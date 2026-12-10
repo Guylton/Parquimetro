@@ -41,7 +41,7 @@ body{
         font: inherit;
         }
     input{
-        border: 1px #aaa;
+        border: 1px solid #aaa;
         }
     button{
         background-color: #347;
